@@ -41,7 +41,7 @@
 
 <!-- about-me:start -->
 <details>
-<summary><b>More about me</b> · the whole profile as plain text</summary>
+<summary><sub>More about me · the whole profile as plain text</sub></summary>
 <br/>
 
 Full-stack developer owning products end to end within the modern TypeScript ecosystem.

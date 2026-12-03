@@ -10,7 +10,7 @@ const bulletList = (rows: readonly (readonly [string, string])[]) =>
 function aboutMeMarkdown(): string {
   const stackRows = STACK.rows.map(([label, tools]) => [label, tools.map(([name]) => name).join(", ")] as const);
   return `<details>
-<summary><b>More about me</b> · the whole profile as plain text</summary>
+<summary><sub>More about me · the whole profile as plain text</sub></summary>
 <br/>
 
 ${ABOUT.intro}
