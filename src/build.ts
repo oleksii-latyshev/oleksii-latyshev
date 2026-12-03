@@ -11,8 +11,8 @@ import { THEMES } from "./theme";
 
 const OUT_DIR = new URL("../dist/", import.meta.url).pathname;
 
-const token = process.env.GH_STATS_TOKEN || process.env.GITHUB_TOKEN;
-if (!token) throw new Error("Set GH_STATS_TOKEN, locally: GH_STATS_TOKEN=$(gh auth token) bun run build");
+const token = process.env.GITHUB_TOKEN;
+if (!token) throw new Error("Set GITHUB_TOKEN, locally: GITHUB_TOKEN=$(gh auth token) bun run build");
 
 const [stats, { projects, total }] = await Promise.all([fetchStats(token), fetchProjects(SHOWCASE.maxCoversInFan)]);
 

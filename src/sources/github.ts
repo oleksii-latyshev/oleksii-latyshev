@@ -29,7 +29,7 @@ const QUERY = `query($login: String!, $after: String) {
       totalRepositoriesWithContributedCommits
       contributionCalendar { totalContributions }
     }
-    repositories(first: 100, after: $after, ownerAffiliations: OWNER, isFork: false) {
+    repositories(first: 100, after: $after, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
       pageInfo { hasNextPage endCursor }
       nodes {
         stargazerCount

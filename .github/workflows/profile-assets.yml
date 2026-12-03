@@ -28,7 +28,7 @@ jobs:
 
       - run: bun run build
         env:
-          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
 
       - name: Fail if README is out of sync with src/content.ts
         run: git diff --exit-code README.md
