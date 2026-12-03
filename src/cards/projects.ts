@@ -13,7 +13,7 @@ const TEXT_X = PAD + 12;
 const TEXT_WIDTH = 290;
 const FADE_START_X = 370;
 const FADE_END_X = 440;
-const MIN_HEIGHT = 420;
+const MIN_HEIGHT = 300;
 
 function fanAnglesFeaturedFirst(count: number): number[] {
   const maxAngle = MAX_FAN_ANGLE_BY_COUNT[count - 1] ?? MAX_FAN_ANGLE_BY_COUNT.at(-1)!;
@@ -22,42 +22,28 @@ function fanAnglesFeaturedFirst(count: number): number[] {
   return evenlySpread.sort(centreOutRightBeforeLeft);
 }
 
-function textColumn(projects: Project[], total: number, t: Theme): { body: string[]; height: number } {
+function textColumn(total: number, t: Theme): { body: string[]; height: number } {
   const body: string[] = [];
-  let y = PAD + 34;
-  body.push(text(TEXT_X, y, esc(SHOWCASE.eyebrow.toUpperCase()), { size: 12, weight: 600, fill: t.accent.blue, letterSpacing: 1.4 }));
-  y += 40;
+  let y = PAD + 40;
+  const eyebrow = `${SHOWCASE.eyebrow} · ${total} ${total === 1 ? "project" : "projects"}`.toUpperCase();
+  body.push(text(TEXT_X, y, esc(eyebrow), { size: 12, weight: 600, fill: t.accent.blue, letterSpacing: 1.4 }));
+  y += 42;
   for (const line of wrapText(SHOWCASE.title, TEXT_WIDTH, 30, 700)) {
     body.push(text(TEXT_X, y, esc(line), { size: 30, weight: 700, fill: t.fg, letterSpacing: -0.6 }));
     y += 36;
   }
-  y += 2;
-  for (const line of wrapText(SHOWCASE.body, TEXT_WIDTH, 14)) {
+  for (const line of wrapText(SHOWCASE.summary, TEXT_WIDTH, 14)) {
     body.push(text(TEXT_X, y, esc(line), { size: 14, fill: t.muted }));
     y += 21;
   }
   y += 18;
-  for (const project of projects) {
-    body.push(
-      `<rect x="${TEXT_X}" y="${y - 14}" width="3" height="34" rx="1.5" fill="${t.hairline}"/>`,
-      text(TEXT_X + 14, y, esc(project.name), { size: 14, weight: 600, fill: t.fg }),
-      text(TEXT_X + 14, y + 17, esc(project.tagline), { size: 12, fill: t.muted, mono: true }),
-    );
-    y += 44;
-  }
-  const hiddenCount = total - projects.length;
-  if (hiddenCount > 0) {
-    body.push(text(TEXT_X + 14, y - 4, `+${hiddenCount} more on the site`, { size: 13, weight: 500, fill: t.accent.blue }));
-    y += 30;
-  }
-  y += 4;
   const ctaLabel = `${SHOWCASE.cta}  →`;
   const ctaWidth = estimateTextWidth(ctaLabel, 14, 600) + 36;
   body.push(
     `<rect x="${TEXT_X}" y="${y}" width="${round(ctaWidth)}" height="38" rx="19" fill="${t.fg}"/>`,
     text(TEXT_X + ctaWidth / 2, y + 24, esc(ctaLabel), { size: 14, weight: 600, fill: t.githubPageBackground, anchor: "middle" }),
   );
-  return { body, height: y + 38 + PAD + 12 };
+  return { body, height: y + 38 + PAD + 16 };
 }
 
 function browserWindow(project: Project, index: number, x: number, y: number, t: Theme): string {
@@ -106,9 +92,9 @@ function showcaseDefs(height: number, t: Theme): string {
 }
 
 export function projectsCard(projects: Project[], total: number, t: Theme): string {
-  const column = textColumn(projects, total, t);
+  const column = textColumn(total, t);
   const height = Math.max(column.height, MIN_HEIGHT);
-  const windowsTop = height / 2 - WINDOW_HEIGHT / 2 + 40;
+  const windowsTop = 64;
   const pivotY = windowsTop + WINDOW_HEIGHT / 2 + FAN_PIVOT_DISTANCE;
   const angles = fanAnglesFeaturedFirst(projects.length);
   const backToFront = projects.map((_, i) => i).reverse();

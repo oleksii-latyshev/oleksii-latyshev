@@ -30,6 +30,9 @@ jobs:
         env:
           GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
 
+      - name: Fail if README is out of sync with src/content.ts
+        run: git diff --exit-code README.md
+
       - name: Publish to the output branch
         working-directory: dist
         run: |

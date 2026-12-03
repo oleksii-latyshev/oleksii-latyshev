@@ -53,7 +53,16 @@ export const STATS = {
 export const SHOWCASE = {
   eyebrow: "Portfolio",
   title: "Projects & experiments",
-  body: "Products I design, build and ship end to end. Every project page tells the whole story: the problem, how it works and what you can do with it.",
+  summary: "Designed, built and shipped end to end.",
   cta: "Explore the portfolio",
   maxCoversInFan: 5,
 };
+
+export const TOOLBOX: [string, string][] = [
+  ["Languages", "TypeScript, JavaScript (ESNext), SQL, HTML, CSS, SCSS, Python (basics), Rust (basics)"],
+  ["Frameworks & libraries", "Svelte, Redux Toolkit, Zustand, TanStack Query, Axios, shadcn/ui, Radix UI"],
+  ["Databases & ORMs", "PostgreSQL, MySQL, MongoDB, Prisma, Drizzle"],
+  ["Architecture & design", "Feature-Sliced Design, Turborepo monorepos, Clean Architecture, Figma"],
+  ["Testing & quality", "Vitest, Jest, React Testing Library, Storybook, Biome, ESLint, Prettier"],
+  ["DevOps & cloud", "AWS (S3, CloudFront, Route 53), Docker, GitHub Actions, Git"],
+];

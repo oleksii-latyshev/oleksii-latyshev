@@ -6,6 +6,7 @@ import { statsCard } from "./cards/stats";
 import { LINKS, SHOWCASE } from "./content";
 import { fetchStats } from "./sources/github";
 import { fetchProjects } from "./sources/portfolio";
+import { writeAboutMeSection } from "./readme";
 import { THEMES } from "./theme";
 
 const OUT_DIR = new URL("../dist/", import.meta.url).pathname;
@@ -29,6 +30,7 @@ for (const t of THEMES) {
 await rm(OUT_DIR, { recursive: true, force: true });
 await mkdir(OUT_DIR, { recursive: true });
 await Promise.all([...files].map(([name, svg]) => Bun.write(OUT_DIR + name, svg)));
+await writeAboutMeSection();
 
 const sizeKb = (name: string) => `${Math.round(Buffer.byteLength(files.get(name)!) / 1024)} KB`;
 console.log(`wrote ${files.size} files to dist/ (projects ${sizeKb("projects-dark.svg")})`);
