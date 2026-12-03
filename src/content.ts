@@ -30,9 +30,10 @@ export const STACK: { title: string; rows: [string, [string, Accent][]][] } = {
   rows: [
     ["Core", [["TypeScript", "blue"], ["JavaScript", "yellow"]]],
     ["Web & mobile", [["Next.js", "blue"], ["React", "cyan"], ["React Native", "cyan"], ["Expo", "purple"], ["Tailwind", "teal"]]],
-    ["Backend", [["NestJS", "red"], ["Elysia.js", "pink"], ["Node.js", "green"], ["Express", "yellow"]]],
-    ["Data", [["PostgreSQL", "indigo"], ["MySQL", "indigo"], ["Prisma", "cyan"], ["Drizzle", "amber"]]],
-    ["Cloud & infra", [["AWS", "amber"], ["Docker", "sky"], ["CI/CD", "sky"]]],
+    ["Backend", [["Nest.js", "red"], ["Elysia.js", "pink"], ["Node.js", "green"], ["Express.js", "yellow"]]],
+    ["API & messaging", [["GraphQL", "pink"], ["Apollo", "purple"], ["REST", "sky"], ["RabbitMQ", "amber"]]],
+    ["Data", [["PostgreSQL", "indigo"], ["MySQL", "indigo"], ["MongoDB", "green"], ["Prisma", "cyan"], ["Drizzle", "amber"]]],
+    ["Cloud & infra", [["AWS", "amber"], ["Docker", "sky"], ["Terraform", "purple"], ["Ansible", "red"], ["Grafana", "amber"], ["CI/CD", "sky"]]],
   ],
 };
 

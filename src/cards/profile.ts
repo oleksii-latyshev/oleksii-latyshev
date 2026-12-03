@@ -41,31 +41,23 @@ const snapshot: CardContent = (x, t) => {
   const rowStep = 40;
   const body = [cardHeading(x, 0, NARROW, SNAPSHOT.title, t.accent.purple, t)];
   let y = FIRST_LINE_BELOW_HEADING + 4;
-  SNAPSHOT.rows.forEach(([label, value], i) => {
-    if (i > 0) {
-      const separatorY = y - rowStep / 2 - 3;
-      body.push(`<line x1="${x + PAD}" x2="${x + NARROW - PAD}" y1="${separatorY}" y2="${separatorY}" stroke="${t.hairline}"/>`);
-    }
+  for (const [label, value] of SNAPSHOT.rows) {
     body.push(
       text(x + PAD, y, esc(label), { size: 14, fill: t.muted }),
       text(x + NARROW - PAD, y, esc(value), { size: 14, weight: 500, fill: t.fg, anchor: "end" }),
     );
     y += rowStep;
-  });
+  }
   return { body, height: y - rowStep + PAD + 4 };
 };
 
 function stackCard(y: number, t: Theme): { svg: string; height: number } {
   const labelColumn = 150;
   const chipGap = 8;
-  const rowStep = 44;
+  const rowStep = 38;
   const body = [cardHeading(0, 0, W, STACK.title, t.accent.blue, t)];
   let rowTop = FIRST_LINE_BELOW_HEADING - 16;
-  STACK.rows.forEach(([label, tools], i) => {
-    if (i > 0) {
-      const separatorY = rowTop - (rowStep - 24) / 2;
-      body.push(`<line x1="${PAD}" x2="${W - PAD}" y1="${separatorY}" y2="${separatorY}" stroke="${t.hairline}"/>`);
-    }
+  for (const [label, tools] of STACK.rows) {
     body.push(text(PAD, rowTop + 16.5, esc(label), { size: 14, fill: t.muted }));
     let chipX = PAD + labelColumn;
     for (const [name, color] of tools) {
@@ -73,7 +65,7 @@ function stackCard(y: number, t: Theme): { svg: string; height: number } {
       chipX += capsuleWidth(name) + chipGap;
     }
     rowTop += rowStep;
-  });
+  }
   const height = rowTop - rowStep + 24 + PAD;
   const svg = [`<g transform="translate(0 ${y})">`, cardSurface(0, 0, W, height, t), ...body, "</g>"].join("\n");
   return { svg, height };
