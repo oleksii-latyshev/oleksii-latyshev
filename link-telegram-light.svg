@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="111" height="32" viewBox="0 0 111 32" role="img" aria-label="Telegram">
+<title>Telegram</title>
+
+<rect x=".5" y=".5" width="110" height="31" rx="16" fill="#e7f3f9" stroke="#aad4eb"/>
+<circle cx="18" cy="16" r="4" fill="#0b84c6"/>
+<text x="30" y="20.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1d1d1f">Telegram</text>
+</svg>

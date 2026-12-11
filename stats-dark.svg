@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="257" viewBox="0 0 880 257" role="img" aria-label="GitHub activity over the last 12 months: 4,017 contributions, 839 commits, 594 pull requests, 11 repositories. Top languages: TypeScript 92.4%, Rust 7.0%, Python 0.2%, JavaScript 0.2%, Svelte 0.1%.">
+<title>GitHub activity over the last 12 months: 4,017 contributions, 839 commits, 594 pull requests, 11 repositories. Top languages: TypeScript 92.4%, Rust 7.0%, Python 0.2%, JavaScript 0.2%, Svelte 0.1%.</title>
+<defs>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#181e26"/><stop offset="1" stop-color="#12171e"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.09"/><stop offset=".22" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="503" height="255" rx="20" fill="url(#card)" stroke="#2a313b"/>
+<rect x="1.5" y="1.5" width="501" height="253" rx="19" fill="none" stroke="url(#sheen)"/>
+<rect x="520.5" y="0.5" width="359" height="255" rx="20" fill="url(#card)" stroke="#2a313b"/>
+<rect x="521.5" y="1.5" width="357" height="253" rx="19" fill="none" stroke="url(#sheen)"/>
+<circle cx="28" cy="33" r="4" fill="#5aa2ff"/>
+<text x="40" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5aa2ff">Last 12 months</text>
+<text x="24" y="112" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-1" fill="#f0f3f6">4,017</text>
+<text x="25" y="136" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Contributions</text>
+<text x="252" y="112" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-1" fill="#f0f3f6">839</text>
+<text x="253" y="136" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Commits</text>
+<text x="24" y="196" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-1" fill="#f0f3f6">594</text>
+<text x="25" y="220" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Pull requests</text>
+<text x="252" y="196" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-1" fill="#f0f3f6">11</text>
+<text x="253" y="220" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Repositories</text>
+<circle cx="548" cy="33" r="4" fill="#bf8bff"/>
+<text x="560" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#bf8bff">Languages</text>
+<text x="856" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#9198a1">by code size</text>
+<rect x="544" y="66" width="312" height="8" rx="4" fill="#1f262f"/>
+<clipPath id="bar"><rect x="544" y="66" width="312" height="8" rx="4"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="544" y="66" width="286.2" height="8" fill="#3178c6"/>
+<rect x="832.2" y="66" width="19.7" height="8" fill="#dea584"/>
+<rect x="853.9" y="66" width="1" height="8" fill="#3572A5"/>
+<rect x="854.6" y="66" width="1" height="8" fill="#f1e05a"/>
+<rect x="855.1" y="66" width="1" height="8" fill="#ff3e00"/>
+</g>
+<circle cx="549" cy="103" r="5" fill="#3178c6"/>
+<text x="562" y="108" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f0f3f6">TypeScript</text>
+<text x="856" y="108" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" text-anchor="end" fill="#9198a1">92.4%</text>
+<circle cx="549" cy="133" r="5" fill="#dea584"/>
+<text x="562" y="138" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f0f3f6">Rust</text>
+<text x="856" y="138" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" text-anchor="end" fill="#9198a1">7.0%</text>
+<circle cx="549" cy="163" r="5" fill="#3572A5"/>
+<text x="562" y="168" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f0f3f6">Python</text>
+<text x="856" y="168" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" text-anchor="end" fill="#9198a1">0.2%</text>
+<circle cx="549" cy="193" r="5" fill="#f1e05a"/>
+<text x="562" y="198" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f0f3f6">JavaScript</text>
+<text x="856" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" text-anchor="end" fill="#9198a1">0.2%</text>
+<circle cx="549" cy="223" r="5" fill="#ff3e00"/>
+<text x="562" y="228" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f0f3f6">Svelte</text>
+<text x="856" y="228" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" text-anchor="end" fill="#9198a1">0.1%</text>
+</svg>
