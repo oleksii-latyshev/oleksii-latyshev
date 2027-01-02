@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="606" viewBox="0 0 880 606" role="img" aria-label="About: Full-stack developer owning products end to end within the modern TypeScript ecosystem. End-to-end delivery: taking features from design mockup to production — UI, API, database and infrastructure. Web &amp; mobile: building web apps and cross-platform mobile apps backed by reusable design systems. Backend &amp; integrations: designing modular services, webhook integrations and solid relational data models. Snapshot: Experience: Since 2023; Education: M.S. in CS · NURE (2025); Location: Kharkiv, UA · Remote; Languages: UA native · EN B1; Focus: Full-stack &amp; mobile. Stack: Core: TypeScript, JavaScript; Web &amp; mobile: Next.js, React, React Native, Expo, Tailwind; Backend: Nest.js, Elysia.js, Node.js, Express.js; API &amp; messaging: GraphQL, Apollo, REST, RabbitMQ; Data: PostgreSQL, MySQL, MongoDB, Prisma, Drizzle; Cloud &amp; infra: AWS, Docker, Terraform, Ansible, Grafana, CI/CD.">
+<title>About: Full-stack developer owning products end to end within the modern TypeScript ecosystem. End-to-end delivery: taking features from design mockup to production — UI, API, database and infrastructure. Web &amp; mobile: building web apps and cross-platform mobile apps backed by reusable design systems. Backend &amp; integrations: designing modular services, webhook integrations and solid relational data models. Snapshot: Experience: Since 2023; Education: M.S. in CS · NURE (2025); Location: Kharkiv, UA · Remote; Languages: UA native · EN B1; Focus: Full-stack &amp; mobile. Stack: Core: TypeScript, JavaScript; Web &amp; mobile: Next.js, React, React Native, Expo, Tailwind; Backend: Nest.js, Elysia.js, Node.js, Express.js; API &amp; messaging: GraphQL, Apollo, REST, RabbitMQ; Data: PostgreSQL, MySQL, MongoDB, Prisma, Drizzle; Cloud &amp; infra: AWS, Docker, Terraform, Ansible, Grafana, CI/CD.</title>
+<defs>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#181e26"/><stop offset="1" stop-color="#12171e"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.09"/><stop offset=".22" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+</defs>
+<g transform="translate(0 0)">
+<rect x="0.5" y="0.5" width="503" height="294" rx="20" fill="url(#card)" stroke="#2a313b"/>
+<rect x="1.5" y="1.5" width="501" height="292" rx="19" fill="none" stroke="url(#sheen)"/>
+<rect x="520.5" y="0.5" width="359" height="294" rx="20" fill="url(#card)" stroke="#2a313b"/>
+<rect x="521.5" y="1.5" width="357" height="292" rx="19" fill="none" stroke="url(#sheen)"/>
+<circle cx="28" cy="33" r="4" fill="#5aa2ff"/>
+<text x="40" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5aa2ff">About</text>
+<rect x="328.366" y="22" width="151.63400000000004" height="22" rx="11" fill="none" stroke="#2a313b"/>
+<text x="404.2" y="37" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#9198a1">TypeScript ecosystem</text>
+<text x="24" y="78" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="-0.2" fill="#f0f3f6">Full-stack developer owning products end to</text>
+<text x="24" y="104" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="-0.2" fill="#f0f3f6">end within the modern TypeScript ecosystem.</text>
+<text x="24" y="142" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1"><tspan font-weight="600" fill="#f0f3f6">End-to-end delivery: </tspan>taking features from design mockup to</text>
+<text x="24" y="163" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">production — UI, API, database and infrastructure.</text>
+<text x="24" y="194" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1"><tspan font-weight="600" fill="#f0f3f6">Web &amp; mobile: </tspan>building web apps and cross-platform mobile apps</text>
+<text x="24" y="215" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">backed by reusable design systems.</text>
+<text x="24" y="246" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1"><tspan font-weight="600" fill="#f0f3f6">Backend &amp; integrations: </tspan>designing modular services, webhook</text>
+<text x="24" y="267" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">integrations and solid relational data models.</text>
+<circle cx="548" cy="33" r="4" fill="#bf8bff"/>
+<text x="560" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#bf8bff">Snapshot</text>
+<text x="544" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Experience</text>
+<text x="856" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#f0f3f6">Since 2023</text>
+<text x="544" y="116" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Education</text>
+<text x="856" y="116" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#f0f3f6">M.S. in CS · NURE (2025)</text>
+<text x="544" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Location</text>
+<text x="856" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#f0f3f6">Kharkiv, UA · Remote</text>
+<text x="544" y="196" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Languages</text>
+<text x="856" y="196" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#f0f3f6">UA native · EN B1</text>
+<text x="544" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Focus</text>
+<text x="856" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#f0f3f6">Full-stack &amp; mobile</text>
+</g>
+<g transform="translate(0 311)">
+<rect x="0.5" y="0.5" width="879" height="293" rx="20" fill="url(#card)" stroke="#2a313b"/>
+<rect x="1.5" y="1.5" width="877" height="291" rx="19" fill="none" stroke="url(#sheen)"/>
+<circle cx="28" cy="33" r="4" fill="#5aa2ff"/>
+<text x="40" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5aa2ff">Production stack</text>
+<text x="24" y="72.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Core</text>
+<rect x="174" y="56" width="92" height="24" rx="12" fill="#5aa2ff" fill-opacity="0.12"/>
+<circle cx="185" cy="68" r="3" fill="#5aa2ff"/>
+<text x="193" y="72.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">TypeScript</text>
+<rect x="274" y="56" width="92" height="24" rx="12" fill="#facc15" fill-opacity="0.12"/>
+<circle cx="285" cy="68" r="3" fill="#facc15"/>
+<text x="293" y="72.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">JavaScript</text>
+<text x="24" y="110.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Web &amp; mobile</text>
+<rect x="174" y="94" width="68" height="24" rx="12" fill="#5aa2ff" fill-opacity="0.12"/>
+<circle cx="185" cy="106" r="3" fill="#5aa2ff"/>
+<text x="193" y="110.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Next.js</text>
+<rect x="250" y="94" width="62" height="24" rx="12" fill="#22d3ee" fill-opacity="0.12"/>
+<circle cx="261" cy="106" r="3" fill="#22d3ee"/>
+<text x="269" y="110.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">React</text>
+<rect x="320" y="94" width="103" height="24" rx="12" fill="#22d3ee" fill-opacity="0.12"/>
+<circle cx="331" cy="106" r="3" fill="#22d3ee"/>
+<text x="339" y="110.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">React Native</text>
+<rect x="431" y="94" width="57" height="24" rx="12" fill="#bf8bff" fill-opacity="0.12"/>
+<circle cx="442" cy="106" r="3" fill="#bf8bff"/>
+<text x="450" y="110.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Expo</text>
+<rect x="496" y="94" width="78" height="24" rx="12" fill="#2dd4bf" fill-opacity="0.12"/>
+<circle cx="507" cy="106" r="3" fill="#2dd4bf"/>
+<text x="515" y="110.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Tailwind</text>
+<text x="24" y="148.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Backend</text>
+<rect x="174" y="132" width="68" height="24" rx="12" fill="#ff6b6b" fill-opacity="0.12"/>
+<circle cx="185" cy="144" r="3" fill="#ff6b6b"/>
+<text x="193" y="148.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Nest.js</text>
+<rect x="250" y="132" width="77" height="24" rx="12" fill="#f472b6" fill-opacity="0.12"/>
+<circle cx="261" cy="144" r="3" fill="#f472b6"/>
+<text x="269" y="148.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Elysia.js</text>
+<rect x="335" y="132" width="71" height="24" rx="12" fill="#3dd68c" fill-opacity="0.12"/>
+<circle cx="346" cy="144" r="3" fill="#3dd68c"/>
+<text x="354" y="148.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Node.js</text>
+<rect x="414" y="132" width="89" height="24" rx="12" fill="#facc15" fill-opacity="0.12"/>
+<circle cx="425" cy="144" r="3" fill="#facc15"/>
+<text x="433" y="148.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Express.js</text>
+<text x="24" y="186.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">API &amp; messaging</text>
+<rect x="174" y="170" width="78" height="24" rx="12" fill="#f472b6" fill-opacity="0.12"/>
+<circle cx="185" cy="182" r="3" fill="#f472b6"/>
+<text x="193" y="186.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">GraphQL</text>
+<rect x="260" y="170" width="64" height="24" rx="12" fill="#bf8bff" fill-opacity="0.12"/>
+<circle cx="271" cy="182" r="3" fill="#bf8bff"/>
+<text x="279" y="186.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Apollo</text>
+<rect x="332" y="170" width="62" height="24" rx="12" fill="#38bdf8" fill-opacity="0.12"/>
+<circle cx="343" cy="182" r="3" fill="#38bdf8"/>
+<text x="351" y="186.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">REST</text>
+<rect x="402" y="170" width="84" height="24" rx="12" fill="#fbbf24" fill-opacity="0.12"/>
+<circle cx="413" cy="182" r="3" fill="#fbbf24"/>
+<text x="421" y="186.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">RabbitMQ</text>
+<text x="24" y="224.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Data</text>
+<rect x="174" y="208" width="98" height="24" rx="12" fill="#8b93ff" fill-opacity="0.12"/>
+<circle cx="185" cy="220" r="3" fill="#8b93ff"/>
+<text x="193" y="224.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">PostgreSQL</text>
+<rect x="280" y="208" width="71" height="24" rx="12" fill="#8b93ff" fill-opacity="0.12"/>
+<circle cx="291" cy="220" r="3" fill="#8b93ff"/>
+<text x="299" y="224.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">MySQL</text>
+<rect x="359" y="208" width="83" height="24" rx="12" fill="#3dd68c" fill-opacity="0.12"/>
+<circle cx="370" cy="220" r="3" fill="#3dd68c"/>
+<text x="378" y="224.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">MongoDB</text>
+<rect x="450" y="208" width="69" height="24" rx="12" fill="#22d3ee" fill-opacity="0.12"/>
+<circle cx="461" cy="220" r="3" fill="#22d3ee"/>
+<text x="469" y="224.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Prisma</text>
+<rect x="527" y="208" width="68" height="24" rx="12" fill="#fbbf24" fill-opacity="0.12"/>
+<circle cx="538" cy="220" r="3" fill="#fbbf24"/>
+<text x="546" y="224.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Drizzle</text>
+<text x="24" y="262.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Cloud &amp; infra</text>
+<rect x="174" y="246" width="55" height="24" rx="12" fill="#fbbf24" fill-opacity="0.12"/>
+<circle cx="185" cy="258" r="3" fill="#fbbf24"/>
+<text x="193" y="262.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">AWS</text>
+<rect x="237" y="246" width="69" height="24" rx="12" fill="#38bdf8" fill-opacity="0.12"/>
+<circle cx="248" cy="258" r="3" fill="#38bdf8"/>
+<text x="256" y="262.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Docker</text>
+<rect x="314" y="246" width="86" height="24" rx="12" fill="#bf8bff" fill-opacity="0.12"/>
+<circle cx="325" cy="258" r="3" fill="#bf8bff"/>
+<text x="333" y="262.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Terraform</text>
+<rect x="408" y="246" width="71" height="24" rx="12" fill="#ff6b6b" fill-opacity="0.12"/>
+<circle cx="419" cy="258" r="3" fill="#ff6b6b"/>
+<text x="427" y="262.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Ansible</text>
+<rect x="487" y="246" width="73" height="24" rx="12" fill="#fbbf24" fill-opacity="0.12"/>
+<circle cx="498" cy="258" r="3" fill="#fbbf24"/>
+<text x="506" y="262.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">Grafana</text>
+<rect x="568" y="246" width="61" height="24" rx="12" fill="#38bdf8" fill-opacity="0.12"/>
+<circle cx="579" cy="258" r="3" fill="#38bdf8"/>
+<text x="587" y="262.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable', 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#f0f3f6">CI/CD</text>
+</g>
+</svg>
